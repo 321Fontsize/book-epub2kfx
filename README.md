@@ -1,4 +1,4 @@
-# calibre-epub2kfx
+# book-epub2kfx
 
 把一本或多本无 DRM 的可重排 EPUB 文字书转换为 KFX。默认在本机用 Python 生成，保留源文件。也可以选用 Calibre 的 KFX Output 插件。
 
